@@ -14,8 +14,8 @@ I received my Ph.D. from the <a href="https://gsai.kaist.ac.kr/" target="_blank"
 ## Research Interests
 My recent research interests center on **personal agents** and **recursive self-improvement (RSI)**: how agents can grow more capable through experience while remaining safe and responsive to individual users.
 
-- **Personal Agents:** A self-evolving red-teaming framework for personal agents across multi-service ecosystems (<a href="#paper-x-agentred" data-scroll-ignore>Preprint’26</a>), and personalized preference memory.
-- **Self-Evolving Agents:** Self-evolution from long-horizon trajectories (<a href="#paper-co-evolving-agents" data-scroll-ignore>Preprint’26</a>), and skill memory for unknown actions and new tasks in evolving environments.
+- **Personal Agents:** A self-evolving red-teaming framework for personal agents across multi-service ecosystems (<a href="#paper-x-agentred" data-scroll-ignore>ICLR’27</a>), and personalized preference memory.
+- **Self-Evolving Agents:** Self-evolution from long-horizon trajectories (<a href="#paper-co-evolving-agents" data-scroll-ignore>ICLR’27</a>), and skill memory for unknown actions and new tasks in evolving environments.
 - **Reliability:** Robust visual reasoning through interpreting and steering vision-language model activations (<a href="#paper-flipdir" data-scroll-ignore>Preprint’26</a>), and robust learning with biased data (<a href="#paper-cdvg" data-scroll-ignore>ICML’23</a>, <a href="#paper-prunerf" data-scroll-ignore>ICML’24</a>, <a href="#paper-self-influence" data-scroll-ignore>NeurIPS’24</a>).
 
 <!---
@@ -67,6 +67,7 @@ My primary research interest in 3D vision falls into two branches following: 1) 
 ## News
 
 <dl class="news-list">
+  <div class="news-row"><dt>Dec 2026</dt><dd>Two papers accepted to ICLR 2027 (<a href="#paper-x-agentred" data-scroll-ignore aria-label="ICLR 2027 paper 1">[1]</a>, <a href="#paper-co-evolving-agents" data-scroll-ignore aria-label="ICLR 2027 paper 2">[2]</a>).</dd></div>
   <div class="news-row"><dt>Nov 2026</dt><dd>One paper accepted to <a href="#paper-web-agents" data-scroll-ignore>EACL 2027</a>.</dd></div>
   <div class="news-row"><dt>Sep 2026</dt><dd>Co-organizing <a href="https://advml-frontier.github.io/">AdvML-Frontiers × CoTMA</a> at COLM 2026.</dd></div>
   <div class="news-row"><dt>Jun 2026</dt><dd>Joined Meta Superintelligence Labs as a Research Scientist Intern.</dd></div>
@@ -84,17 +85,19 @@ My primary research interest in 3D vision falls into two branches following: 1) 
 - <span class="publication-title" id="paper-action-discovery">From Action Discovery to Task Completion: Self-Evolving Agents with Graph-Structured Skill Memory</span> \\
 <span style="font-size: 90%;"> **Yeonsung Jung**, Trilok Padhi, Eunho Yang, Ninareh Mehrabi </span> <br>
 
-- <span class="publication-title" id="paper-x-agentred">X-AgentRed: Red-Teaming Personal Agents in Evolving Multi-Service Ecosystems</span><br><span style="white-space: nowrap;"><a href="https://arxiv.org/pdf/2610.13886" target="_blank" rel="noopener" style="color: #1E90FF">[paper]</a> <a href="/projects/x-agentred/" target="_blank" rel="noopener" style="color: #1E90FF">[project]</a></span> \\
-<span style="font-size: 90%;"> **Yeonsung Jung**, Zhiyuan Wang, Zifan Wang, Vítor Albiero, Benjamin Newman, Edoardo Debenedetti, Ivan Evtimov, Ninareh Mehrabi </span> <br>
-
 - <span class="publication-title" id="paper-flipdir">Looks the Same, Answers Differently: Flip-Direction Steering for Robust Vision-Language Reasoning</span> <a href="https://arxiv.org/pdf/2609.28851" target="_blank" rel="noopener" style="color: #1E90FF">[paper]</a> <a href="/projects/flipdir/" target="_blank" rel="noopener" style="color: #1E90FF">[project]</a> \\
 <span style="font-size: 90%;"> **Yeonsung Jung**, Joonhyun Jeong, Hoang Pham, Joowon Kim, Yoonsik Park, Viet Dac Lai†, Eunho Yang† </span> <br>
 
-- <span class="publication-title" id="paper-co-evolving-agents">Co-Evolving Agents: Learning from Failures as Hard Negatives</span> <a href="https://arxiv.org/pdf/2511.22254" target="_blank" rel="noopener" style="color: #1E90FF">[paper]</a> <a href="/projects/co-evolving-agents/" target="_blank" rel="noopener" style="color: #1E90FF">[project]</a> \\
-<span style="font-size: 90%;"> **Yeonsung Jung**, Trilok Padhi, Sina Shaham, Dipika Khullar, Joonhyun Jeong, Ninareh Mehrabi†, Eunho Yang† </span> <br>
-
 ## Conference Publications
 <hr>
+- <span class="publication-title" id="paper-x-agentred">X-AgentRed: Red-Teaming Personal Agents in Evolving Multi-Service Ecosystems</span><br><span style="white-space: nowrap;"><a href="https://arxiv.org/pdf/2610.13886" target="_blank" rel="noopener" style="color: #1E90FF">[paper]</a> <a href="/projects/x-agentred/" target="_blank" rel="noopener" style="color: #1E90FF">[project]</a></span> \\
+<span style="font-size: 90%;"> **Yeonsung Jung**, Zhiyuan Wang, Zifan Wang, Vítor Albiero, Benjamin Newman, Edoardo Debenedetti, Ivan Evtimov, Ninareh Mehrabi </span>\\
+<span style="color:darkred">**ICLR**</span> 2027
+
+- <span class="publication-title" id="paper-co-evolving-agents">Co-Evolving Agents: Learning from Failures as Hard Negatives</span> <a href="https://arxiv.org/pdf/2511.22254" target="_blank" rel="noopener" style="color: #1E90FF">[paper]</a> <a href="/projects/co-evolving-agents/" target="_blank" rel="noopener" style="color: #1E90FF">[project]</a> \\
+<span style="font-size: 90%;"> **Yeonsung Jung**, Trilok Padhi, Sina Shaham, Dipika Khullar, Joonhyun Jeong, Ninareh Mehrabi†, Eunho Yang† </span>\\
+<span style="color:darkred">**ICLR**</span> 2027
+
 - <span class="publication-title" id="paper-web-agents">Progress-Aware Action Generation and Selection for Web Agents</span> \\
 <span style="font-size: 90%;"> Joonhyun Jeong, Gilhyun Nam, **Yeonsung Jung**, Eunho Yang </span>\\
 <span style="color:darkred">**EACL**</span> 2027
